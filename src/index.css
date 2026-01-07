@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-higlight1: #9AEBA3;
+  --color-higlight2:#45C4B0;
+  --color-componentbg: #13678A;
+  --color-compo: #012030;
+  --color-bg: #DAFDBA;
+}
