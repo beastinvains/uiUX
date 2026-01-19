@@ -1,0 +1,54 @@
+==================================================
+FEATURE MANIFEST
+Generated: 2026-01-04 22:21:29.748873
+Total features: 22
+Total claims: 747,082
+==================================================
+
+CORE FEATURES (Phase 6):
+  - DESYNPUF_ID
+  - CLM_FROM_DT
+  - CLM_PMT_AMT
+  - AT_PHYSN_NPI
+  - CLM_ID
+  - claims_per_patient
+  - avg_amt_per_patient
+  - amt_deviation_ratio
+  - amt_percentile
+  - is_extreme_claim
+  - provider_risk_intensity
+
+TIME-WINDOW FEATURES (Phase 8):
+  - claims_last_30d
+  - claims_last_90d
+  - amt_avg_last_30d
+  - amt_accel_30d
+  - amt_avg_last_90d
+  - amt_accel_90d
+  - provider_claims_last_90d
+  - provider_extreme_last_90d
+  - provider_risk_surge_90d
+
+ALL COLUMNS (alphabetical):
+  - AT_PHYSN_NPI
+  - CLM_FROM_DT
+  - CLM_ID
+  - CLM_PMT_AMT
+  - DESYNPUF_ID
+  - amt_accel_30d
+  - amt_accel_90d
+  - amt_avg_last_30d
+  - amt_avg_last_90d
+  - amt_deviation_ratio
+  - amt_percentile
+  - avg_amt_per_patient
+  - claims_last_30d
+  - claims_last_90d
+  - claims_per_patient
+  - is_extreme_claim
+  - provider_claims_last_90d
+  - provider_extreme_count
+  - provider_extreme_last_90d
+  - provider_risk_intensity
+  - provider_risk_surge_90d
+  - provider_total_claims

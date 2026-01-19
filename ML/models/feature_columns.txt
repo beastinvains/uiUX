@@ -1,0 +1,5 @@
+claims_per_patient
+avg_amt_per_patient
+amt_deviation_ratio
+amt_percentile
+provider_risk_intensity

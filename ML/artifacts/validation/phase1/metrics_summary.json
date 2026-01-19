@@ -1,0 +1,125 @@
+{
+  "timestamp": "2026-01-04T22:59:59.101429",
+  "disclaimer": "Proxy flags derived from top 5% risk scores",
+  "proxy_threshold_percentile": 0.95,
+  "total_claims": 747082,
+  "proxy_high_risk_claims": 37355,
+  "base_rate": 0.05000120468703569,
+  "proxy_correlation": 0.9703294956426084,
+  "total_amount": 209372650.0,
+  "risk_concentration_at_k": [
+    {
+      "k_percent": 1,
+      "claims_count": 7470,
+      "high_score_count": 7470,
+      "concentration": 1.0,
+      "lift": 19.99951813679561
+    },
+    {
+      "k_percent": 3,
+      "claims_count": 22412,
+      "high_score_count": 22412,
+      "concentration": 1.0,
+      "lift": 19.99951813679561
+    },
+    {
+      "k_percent": 5,
+      "claims_count": 37354,
+      "high_score_count": 37354,
+      "concentration": 1.0,
+      "lift": 19.99951813679561
+    },
+    {
+      "k_percent": 10,
+      "claims_count": 74708,
+      "high_score_count": 37355,
+      "concentration": 0.5000133854473416,
+      "lift": 10.000026770894683
+    },
+    {
+      "k_percent": 20,
+      "claims_count": 149416,
+      "high_score_count": 37355,
+      "concentration": 0.2500066927236708,
+      "lift": 5.000013385447342
+    }
+  ],
+  "dollar_capture": [
+    {
+      "k_percent": 1,
+      "claims_count": 7470,
+      "amount_captured": 22393800.0,
+      "capture_rate": 0.10695666315538348
+    },
+    {
+      "k_percent": 3,
+      "claims_count": 22412,
+      "amount_captured": 54216400.0,
+      "capture_rate": 0.2589469063891583
+    },
+    {
+      "k_percent": 5,
+      "claims_count": 37354,
+      "amount_captured": 78406300.0,
+      "capture_rate": 0.3744820538881272
+    },
+    {
+      "k_percent": 10,
+      "claims_count": 74708,
+      "amount_captured": 122862400.0,
+      "capture_rate": 0.5868120788460193
+    },
+    {
+      "k_percent": 20,
+      "claims_count": 149416,
+      "amount_captured": 160583800.0,
+      "capture_rate": 0.7669760114322477
+    }
+  ],
+  "audit_yield": [
+    {
+      "audit_size": 50,
+      "high_score_found": 50,
+      "yield_rate": 1.0
+    },
+    {
+      "audit_size": 100,
+      "high_score_found": 100,
+      "yield_rate": 1.0
+    },
+    {
+      "audit_size": 500,
+      "high_score_found": 500,
+      "yield_rate": 1.0
+    }
+  ],
+  "risk_bands": [
+    {
+      "band": "Low",
+      "count": 706052,
+      "percentage": 0.9450796565838824,
+      "avg_amount": 177.72664053072577,
+      "proxy_risk_rate": 0.0,
+      "unique_providers": 95151,
+      "top10_provider_share": 0.027887464379394152
+    },
+    {
+      "band": "Medium",
+      "count": 9432,
+      "percentage": 0.012625120134068281,
+      "avg_amount": 1528.0640373197625,
+      "proxy_risk_rate": 0.6103689567430025,
+      "unique_providers": 6117,
+      "top10_provider_share": 0.026505513146734522
+    },
+    {
+      "band": "High",
+      "count": 31598,
+      "percentage": 0.04229522328204936,
+      "avg_amount": 2198.7372618520158,
+      "proxy_risk_rate": 1.0,
+      "unique_providers": 14035,
+      "top10_provider_share": 0.02769162605228179
+    }
+  ]
+}
